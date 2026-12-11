@@ -406,3 +406,6 @@ Sentinel** monitoring service, the **cross-protocol dataset** it accumulates
 boundary is drawn explicitly in [LICENSING.md](./LICENSING.md) — a standard
 open-core split (cf. Sentry, GitLab, CockroachDB): the code is the funnel, the
 operated service + the data are the company.
+
+---
+**More from the author:** [ZEC Route — non-custodial Zcash swaps](https://zecroute.com) · [ZecPocket — non-custodial ZEC wallet](https://zecpocket.com)
